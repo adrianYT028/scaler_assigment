@@ -214,6 +214,4 @@ This was built as a coding assignment to demonstrate fullstack development skill
 
 The result is a calendar app that actually feels good to use. Try the keyboard shortcuts, click around, create some events. The animations are subtle but they make a difference.
 
----
 
-**Last Updated:** November 2, 2025
